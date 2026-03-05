@@ -4,21 +4,6 @@
 It accepts URLs and saves them to disk in multiple formats (HTML snapshots, PDF, screenshot, WARC, git, media, article text, etc).
 ---
 
-## Tech Stack
-
-| Layer | Technology |
-|---|---|
-| Language | Python ≥ 3.7 |
-| Web framework | Django 3.0.8 |
-| Database | SQLite (`data/index.sqlite3`) |
-| Node.js tools | SingleFile, mercury-parser, readability-extractor |
-| Packaging | pip / setuptools + npm |
-| Containerisation | Docker / docker-compose |
-| Type checking | mypy |
-| Linting | flake8 |
-| Testing | pytest |
-
----
 
 ## Repository Layout
 
@@ -88,22 +73,6 @@ pytest tests/test_add.py -v
 
 # Run with output
 pytest tests/ -s
-```
-
----
-
-## Common Commands
-
-```bash
-archivebox init              # Initialise a new archive directory
-archivebox add <URL>         # Archive a URL
-archivebox add < urls.txt    # Archive a list of URLs from stdin
-archivebox remove <URL>      # Remove a snapshot
-archivebox update            # Re-run extractors on existing snapshots
-archivebox list              # List all archived URLs
-archivebox config            # Show / set configuration
-archivebox server            # Start the web UI
-archivebox manage <cmd>      # Run Django management commands
 ```
 
 ---
